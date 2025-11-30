@@ -1,0 +1,1359 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>商業模式戰略全集：50 大獲利引擎 - TONY YANG</title> 
+    
+    <link rel="preconnect" href="https://i.postimg.cc">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=Noto+Serif+TC:wght@700;900&display=swap');
+        
+        :root {
+            --color-primary-dark: #0B1120; /* 深夜藍 */
+            --color-accent-gold: #F59E0B; /* 商業金 */
+            --color-bg-light: #F8FAFC;
+        }
+
+        body, html { 
+            scroll-behavior: smooth; 
+            font-family: 'Noto Sans TC', sans-serif;
+            background-color: var(--color-bg-light);
+            color: #334155;
+        }
+
+        .font-serif { font-family: 'Noto Serif TC', serif; }
+        
+        /* 導覽列優化 */
+        .nav-btn {
+            position: relative;
+            overflow: hidden;
+        }
+        .nav-btn::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background-color: var(--color-accent-gold);
+            transition: width 0.3s;
+        }
+        .nav-btn:hover::after { width: 100%; }
+
+        /* 卡片特效 */
+        .model-card {
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+            border: 1px solid #E2E8F0;
+        }
+        .model-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+            border-color: #94A3B8;
+        }
+
+        /* 圖片互動 */
+        .zoom-img {
+            cursor: zoom-in;
+            transition: transform 0.5s ease;
+        }
+        .zoom-img:hover {
+            transform: scale(1.05);
+        }
+
+        /* 模組引言區塊 */
+        .module-intro {
+            background: linear-gradient(135deg, #1E293B 0%, #0F172A 100%);
+            color: white;
+            border-left: 6px solid var(--color-accent-gold);
+        }
+
+        /* Lightbox */
+        .lightbox {
+            opacity: 0;
+            pointer-events: none;
+            transition: opacity 0.3s;
+        }
+        .lightbox.active {
+            opacity: 1;
+            pointer-events: all;
+        }
+        
+        /* 詳細履歷列表 */
+        .bio-list {
+            list-style-type: disc;
+            padding-left: 1.25rem;
+            margin-bottom: 1rem;
+            font-size: 0.875rem;
+            color: #475569;
+        }
+        .bio-list li {
+            margin-bottom: 0.25rem;
+        }
+    </style>
+</head>
+<body class="antialiased">
+
+    <!-- Header -->
+    <header id="main-header" class="sticky top-0 z-50 bg-slate-900/95 backdrop-blur-md shadow-xl border-b border-slate-700">
+        <nav class="max-w-7xl mx-auto px-4 py-3 flex flex-wrap justify-between items-center">
+            <div class="flex items-center gap-3">
+                <div class="w-8 h-8 bg-amber-500 rounded flex items-center justify-center text-white font-bold font-serif">T</div>
+                <h1 class="text-xl font-bold text-white tracking-wide">商業模式 <span class="text-amber-400">戰略全集</span></h1>
+            </div>
+            <div class="flex flex-wrap gap-1 md:gap-4 mt-2 md:mt-0 text-xs md:text-sm font-medium text-slate-300">
+                <button data-target="intro" class="nav-btn hover:text-white py-1">講師介紹</button>
+                <button data-target="mod1" class="nav-btn hover:text-white py-1">1. 產品創新</button>
+                <button data-target="mod2" class="nav-btn hover:text-white py-1">2. 數位平台</button>
+                <button data-target="mod3" class="nav-btn hover:text-white py-1">3. 財務定價</button>
+                <button data-target="mod4" class="nav-btn hover:text-white py-1">4. 零售供應</button>
+                <button data-target="mod5" class="nav-btn hover:text-white py-1">5. 社會生態</button>
+                <button data-target="appendix" class="nav-btn hover:text-white py-1">附錄</button>
+            </div>
+        </nav>
+    </header>
+
+    <main class="max-w-7xl mx-auto px-4 py-12 space-y-20">
+
+        <!-- 0. 講師與版權 (Intro & Copyright) -->
+        <section id="intro" class="space-y-8">
+            <!-- 講師介紹 -->
+            <div class="bg-white rounded-2xl p-8 shadow-sm border border-slate-100">
+                <div class="flex flex-col md:flex-row gap-8 items-start mb-8">
+                    <div class="w-48 shrink-0 relative group mx-auto md:mx-0">
+                        <div class="absolute inset-0 bg-blue-600 rounded-xl rotate-3 group-hover:rotate-6 transition-transform"></div>
+                        <img src="https://i.postimg.cc/TPpkDFSq/TONY.jpg" alt="Tony Yang" class="relative rounded-xl shadow-lg w-full object-cover aspect-[3/4]" onerror="this.src='https://placehold.co/300x400/1e293b/fff?text=TONY';">
+                    </div>
+                    <div class="flex-1">
+                        <h2 class="text-3xl font-bold text-slate-900 mb-2">TONY YANG 楊文澤 老師</h2>
+                        <p class="text-blue-600 font-medium mb-4 text-lg">融合人文素養與商業策略的實戰導師</p>
+                        <p class="text-slate-600 leading-relaxed mb-6 text-justify">
+                            一位擁有設計靈魂的商業戰略家，60 歲仍充滿好奇心的創新者。不僅教授 AI 與科技，更深信「人」的智慧是科技的靈魂。透過梳理古今中外偉人的思維模型與現代商業模式，致力於啟發學員在數位時代建立不可取代的核心價值。
+                        </p>
+                        <div class="flex gap-3 flex-wrap">
+                            <span class="px-3 py-1 bg-slate-100 text-slate-600 text-xs rounded-full font-bold border border-slate-200">25年+ 顧問經驗</span>
+                            <span class="px-3 py-1 bg-slate-100 text-slate-600 text-xs rounded-full font-bold border border-slate-200">前上市發言人</span>
+                            <span class="px-3 py-1 bg-slate-100 text-slate-600 text-xs rounded-full font-bold border border-slate-200">AI 賦能導師</span>
+                            <span class="px-3 py-1 bg-slate-100 text-slate-600 text-xs rounded-full font-bold border border-slate-200">大學講師</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 詳細經歷 -->
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-x-12 gap-y-6 pt-6 border-t border-slate-100">
+                    <div>
+                        <h4 class="text-lg font-bold text-blue-800 mb-3 border-b-2 border-blue-100 pb-1 inline-block">現職</h4>
+                        <ul class="bio-list">
+                            <li>龍華科技大學 數位行銷暨跨境商務系 講師</li>
+                            <li>智策慧品牌顧問有限公司 資深數位行銷科技顧問</li>
+                        </ul>
+
+                        <h4 class="text-lg font-bold text-blue-800 mb-3 border-b-2 border-blue-100 pb-1 inline-block mt-4">學歷</h4>
+                        <ul class="bio-list">
+                            <li>台大 EMBA 商學組</li>
+                            <li>美國 Arizona State University (ASU) 互動式電腦多媒體設計</li>
+                            <li>北科大工業設計</li>
+                        </ul>
+
+                        <h4 class="text-lg font-bold text-blue-800 mb-3 border-b-2 border-blue-100 pb-1 inline-block mt-4">經歷</h4>
+                        <ul class="bio-list">
+                            <li>轉型創業：脈動心聯股份有限公司創辦人暨執行長</li>
+                            <li>宏碁集團建碁AOPEN(代碼:3046) 整合營銷處處長/全球品牌行銷總監 /企業發言人</li>
+                            <li>台灣數位看板多媒體聯盟(DSMA) 副會長</li>
+                            <li>第29屆亞太廣告年會-雲創台北，雲端數位體驗科技及場域數據行銷整合總規劃</li>
+                            <li>經濟部騰龍計畫，顧客參與式服務設計規劃，偕同計畫主持人</li>
+                            <li>台灣農產品生產追溯資訊系統及行銷推廣，計畫主持人</li>
+                            <li>基隆5G智慧街區多元美食導購推動計畫，偕同計畫主持人</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h4 class="text-lg font-bold text-blue-800 mb-3 border-b-2 border-blue-100 pb-1 inline-block">專家授課經歷</h4>
+                        <ul class="bio-list">
+                            <li>CPC (中國生產力中心) 第34/35/36/40屆『經營管理顧問師班』講師</li>
+                            <li>CPC (中國生產力中心) 培育中小企業成長創價能量 講師</li>
+                            <li>台大EMBA / 長榮EMBA 業師</li>
+                            <li>台北科技大學工業設計系 / 互動系 / 政大企管系/ 世新傳播管理系 / 企管系 業師</li>
+                            <li>2021MarTech行銷科技行銷長認證班 講師</li>
+                            <li>2021/ 2024 /2025 T大使與產業尖兵 講師</li>
+                            <li>第三屆/第四屆/第五屆/第六屆 MarTech行銷科技經理人培訓班講師</li>
+                            <li>2021/2022/2023 雲世代商圈數位轉型及永續經營 輔導顧問</li>
+                            <li>2025 新光人壽AI工具應用 企業內訓講師</li>
+                            <li>2025 經濟部中小企業暨新創署 – 中小微企業數位轉型計畫 講師</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 版權聲明 -->
+            <div class="bg-amber-50 rounded-2xl p-6 border border-amber-100 flex flex-col md:flex-row items-center gap-6">
+                <div class="shrink-0 hidden md:block">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-16 w-16 text-amber-400" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" /></svg>
+                </div>
+                <div>
+                    <h3 class="text-xl font-bold text-amber-800 mb-2 flex items-center gap-2">
+                        <span class="md:hidden">🛡️</span> 課程智慧財產權與應用說明
+                    </h3>
+                    <p class="text-amber-900/80 text-sm leading-relaxed mb-2">
+                        本課程所有內容之編排架構、觀點與教學設計，均為 TONY YANG 楊文澤老師累積多年實務經驗之智慧結晶，受相關智慧財產權法律保護。
+                    </p>
+                    <p class="text-amber-900/80 text-sm leading-relaxed">
+                        課程教材僅供報名學員個人學習、參考。未經 TONY YANG 老師本人書面授權，嚴禁以任何形式進行重製、改作、散佈、公開傳輸。感謝您的尊重與合作。
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Module 1 -->
+        <section id="mod1">
+            <div class="module-intro rounded-xl p-8 mb-8 shadow-lg relative overflow-hidden group">
+                <div class="absolute right-0 top-0 opacity-10 text-9xl font-black font-serif translate-x-10 -translate-y-10 group-hover:translate-x-0 transition-transform">01</div>
+                <h2 class="text-3xl font-bold mb-4">產品與服務創新 <span class="text-amber-400 text-lg block md:inline md:ml-4 font-normal">Product & Service Innovation</span></h2>
+                <p class="text-lg text-slate-200 max-w-3xl leading-relaxed">
+                    「創新不是發明全新的事物，而是重新定義價值的傳遞方式。」<br>
+                    在這個模組中，我們將探討如何打破產品的物理邊界，透過拆解、重組與服務化，創造出讓競爭對手難以模仿的價值主張。從吉列的刀片模式到 IBM 的解決方案，看見產品背後的獲利邏輯。
+                </p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- 1. 刀片與刀架 -->
+                <div class="model-card bg-white rounded-xl overflow-hidden flex flex-col">
+                    <div class="overflow-hidden h-48 bg-gray-100 relative">
+                        <img src="https://i.postimg.cc/XNsMQ4V7/tou-ying-pian3.jpg" alt="刀片與刀架" class="w-full h-full object-cover zoom-img">
+                    </div>
+                    <div class="p-6 flex-1 flex flex-col">
+                        <h3 class="text-xl font-bold text-slate-800 mb-2">1. 刀片與刀架模式</h3>
+                        <p class="text-sm text-slate-500 mb-4">Razor and Blade Model</p>
+                        <p class="text-slate-600 text-sm mb-4 flex-1">以低價甚至虧本銷售主產品（刀架）做為入口，鎖定用戶後，靠高利潤的耗材（刀片）持續獲利。建立「轉換成本」與「持續性需求」。</p>
+                        <div class="bg-slate-50 p-3 rounded text-xs text-slate-500 mb-3">
+                            <strong class="text-slate-700">代表：</strong>吉列 (Gillette), 印表機<br>
+                            <strong class="text-slate-700">關鍵：</strong>專利保護、高頻剛需耗材。
+                        </div>
+                        <div class="border-t pt-3 mt-auto">
+                            <span class="text-xs font-bold text-indigo-600 block mb-1">📹 影片語境</span>
+                            <p class="text-xs text-slate-500">刮鬍刀特寫、清脆的安裝聲、印表機墨水耗盡的紅燈、時間快轉顯示耗材不斷被更換的堆疊。</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 2. 長尾模式 -->
+                <div class="model-card bg-white rounded-xl overflow-hidden flex flex-col">
+                    <div class="overflow-hidden h-48 bg-gray-100 relative">
+                        <img src="https://i.postimg.cc/kXPjQHSm/tou-ying-pian5.jpg" alt="長尾模式" class="w-full h-full object-cover zoom-img">
+                    </div>
+                    <div class="p-6 flex-1 flex flex-col">
+                        <h3 class="text-xl font-bold text-slate-800 mb-2">2. 長尾模式</h3>
+                        <p class="text-sm text-slate-500 mb-4">The Long Tail</p>
+                        <p class="text-slate-600 text-sm mb-4 flex-1">只要通路夠大、庫存成本夠低，銷售大量「冷門小眾商品」的總收益，可以超過銷售少數「熱門暢銷商品」。</p>
+                        <div class="bg-slate-50 p-3 rounded text-xs text-slate-500 mb-3">
+                            <strong class="text-slate-700">代表：</strong>Amazon, Netflix<br>
+                            <strong class="text-slate-700">關鍵：</strong>極低庫存成本、強大搜尋演算法。
+                        </div>
+                        <div class="border-t pt-3 mt-auto">
+                            <span class="text-xs font-bold text-indigo-600 block mb-1">📹 影片語境</span>
+                            <p class="text-xs text-slate-500">無盡延伸的數位貨架、無數小眾書籍封面拼貼成巨大畫布、搜尋游標閃爍、數據曲線向右無限延伸。</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 8. 反向刀片 -->
+                <div class="model-card bg-white rounded-xl overflow-hidden flex flex-col">
+                    <div class="overflow-hidden h-48 bg-gray-100 relative">
+                        <img src="https://i.postimg.cc/3R7RCY3j/tou-ying-pian17.jpg" alt="反向刀片" class="w-full h-full object-cover zoom-img">
+                    </div>
+                    <div class="p-6 flex-1 flex flex-col">
+                        <h3 class="text-xl font-bold text-slate-800 mb-2">8. 反向刀片模式</h3>
+                        <p class="text-sm text-slate-500 mb-4">Reverse Razor and Blade</p>
+                        <p class="text-slate-600 text-sm mb-4 flex-1">與傳統刀片相反。主產品（如 iPhone）高價獲利，配套內容（如 App Store）低價或免費，目的是增加主產品價值與黏著度。</p>
+                        <div class="bg-slate-50 p-3 rounded text-xs text-slate-500 mb-3">
+                            <strong class="text-slate-700">代表：</strong>Apple (iPod+iTunes)<br>
+                            <strong class="text-slate-700">關鍵：</strong>品牌溢價能力、豐富生態系。
+                        </div>
+                        <div class="border-t pt-3 mt-auto">
+                            <span class="text-xs font-bold text-indigo-600 block mb-1">📹 影片語境</span>
+                            <p class="text-xs text-slate-500">精緻的高科技產品旋轉展示、周圍環繞無數漂浮的 App 圖示、金色光芒匯聚於硬體本身。</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 13. 成分品牌 -->
+                <div class="model-card bg-white rounded-xl overflow-hidden flex flex-col">
+                    <div class="overflow-hidden h-48 bg-gray-100 relative">
+                        <img src="https://i.postimg.cc/DfPCcgPH/tou-ying-pian27.jpg" alt="成分品牌" class="w-full h-full object-cover zoom-img">
+                    </div>
+                    <div class="p-6 flex-1 flex flex-col">
+                        <h3 class="text-xl font-bold text-slate-800 mb-2">13. 成分品牌模式</h3>
+                        <p class="text-sm text-slate-500 mb-4">Ingredient Branding</p>
+                        <p class="text-slate-600 text-sm mb-4 flex-1">B2B 上游供應商直接向終端消費者行銷，使消費者指名購買含有該成分的產品，進而倒逼製造商採用。</p>
+                        <div class="bg-slate-50 p-3 rounded text-xs text-slate-500 mb-3">
+                            <strong class="text-slate-700">代表：</strong>Intel, Gore-tex<br>
+                            <strong class="text-slate-700">關鍵：</strong>關鍵性能成分、高額品牌行銷。
+                        </div>
+                        <div class="border-t pt-3 mt-auto">
+                            <span class="text-xs font-bold text-indigo-600 block mb-1">📹 影片語境</span>
+                            <p class="text-xs text-slate-500">筆電上的 Intel 貼紙特寫、防水外套上的 Gore-tex 標籤在雨中閃亮、晶片在主機板上發光的動畫。</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 16. 大規模客製化 -->
+                <div class="model-card bg-white rounded-xl overflow-hidden flex flex-col">
+                    <div class="overflow-hidden h-48 bg-gray-100 relative">
+                        <img src="https://i.postimg.cc/SN5cL23Y/tou-ying-pian33.jpg" alt="大規模客製化" class="w-full h-full object-cover zoom-img">
+                    </div>
+                    <div class="p-6 flex-1 flex flex-col">
+                        <h3 class="text-xl font-bold text-slate-800 mb-2">16. 大規模客製化</h3>
+                        <p class="text-sm text-slate-500 mb-4">Mass Customization</p>
+                        <p class="text-slate-600 text-sm mb-4 flex-1">結合量產效率與訂製獨特性。透過模組化設計，讓消費者在限定範圍內自行搭配，滿足個性化需求。</p>
+                        <div class="bg-slate-50 p-3 rounded text-xs text-slate-500 mb-3">
+                            <strong class="text-slate-700">代表：</strong>Nike By You<br>
+                            <strong class="text-slate-700">關鍵：</strong>柔性供應鏈、直觀的線上設計介面。
+                        </div>
+                        <div class="border-t pt-3 mt-auto">
+                            <span class="text-xs font-bold text-indigo-600 block mb-1">📹 影片語境</span>
+                            <p class="text-xs text-slate-500">球鞋的各個部位變色、材質切換的快節奏蒙太奇、生產線機械手臂靈活組裝不同顏色的零件。</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 18. 體驗銷售 -->
+                <div class="model-card bg-white rounded-xl overflow-hidden flex flex-col">
+                    <div class="overflow-hidden h-48 bg-gray-100 relative">
+                        <img src="https://i.postimg.cc/8Cw5Hxs5/tou-ying-pian37.jpg" alt="體驗銷售" class="w-full h-full object-cover zoom-img">
+                    </div>
+                    <div class="p-6 flex-1 flex flex-col">
+                        <h3 class="text-xl font-bold text-slate-800 mb-2">18. 體驗銷售模式</h3>
+                        <p class="text-sm text-slate-500 mb-4">Experience Selling</p>
+                        <p class="text-slate-600 text-sm mb-4 flex-1">銷售的不只是產品，而是圍繞產品創造的獨特氛圍與記憶。價格中包含了高額的「體驗溢價」。</p>
+                        <div class="bg-slate-50 p-3 rounded text-xs text-slate-500 mb-3">
+                            <strong class="text-slate-700">代表：</strong>Starbucks, Disney<br>
+                            <strong class="text-slate-700">關鍵：</strong>五感體驗設計、情感勞動。
+                        </div>
+                        <div class="border-t pt-3 mt-auto">
+                            <span class="text-xs font-bold text-indigo-600 block mb-1">📹 影片語境</span>
+                            <p class="text-xs text-slate-500">咖啡店內的溫暖燈光與蒸氣、迪士尼城堡的煙火、顧客臉上驚喜的笑容、精緻的包裝拆箱過程。</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 20. 解決方案供應商 -->
+                <div class="model-card bg-white rounded-xl overflow-hidden flex flex-col">
+                    <div class="overflow-hidden h-48 bg-gray-100 relative">
+                        <img src="https://i.postimg.cc/W3Fd1Xp9/tou-ying-pian41.jpg" alt="解決方案供應商" class="w-full h-full object-cover zoom-img">
+                    </div>
+                    <div class="p-6 flex-1 flex flex-col">
+                        <h3 class="text-xl font-bold text-slate-800 mb-2">20. 解決方案供應商</h3>
+                        <p class="text-sm text-slate-500 mb-4">Solution Provider</p>
+                        <p class="text-slate-600 text-sm mb-4 flex-1">顧客要的不是鑽頭，而是牆上的洞。整合硬體、軟體、諮詢，提供一站式解決方案 (Turnkey Solution)。</p>
+                        <div class="bg-slate-50 p-3 rounded text-xs text-slate-500 mb-3">
+                            <strong class="text-slate-700">代表：</strong>IBM, Accenture<br>
+                            <strong class="text-slate-700">關鍵：</strong>深度領域知識、系統整合能力。
+                        </div>
+                        <div class="border-t pt-3 mt-auto">
+                            <span class="text-xs font-bold text-indigo-600 block mb-1">📹 影片語境</span>
+                            <p class="text-xs text-slate-500">複雜的散亂拼圖瞬間組合成完美圖案、工程師與顧問在戰情室指著螢幕、混亂的線路變整齊。</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 34. 租賃模式 -->
+                <div class="model-card bg-white rounded-xl overflow-hidden flex flex-col">
+                    <div class="overflow-hidden h-48 bg-gray-100 relative">
+                        <img src="https://i.postimg.cc/zDwxzjLk/tou-ying-pian69.jpg" alt="租賃模式" class="w-full h-full object-cover zoom-img">
+                    </div>
+                    <div class="p-6 flex-1 flex flex-col">
+                        <h3 class="text-xl font-bold text-slate-800 mb-2">34. 租賃模式</h3>
+                        <p class="text-sm text-slate-500 mb-4">Leasing</p>
+                        <p class="text-slate-600 text-sm mb-4 flex-1">針對高價資產，顧客不買斷，而是簽約付租金獲取使用權。合約結束後資產歸還企業，降低客戶進入門檻。</p>
+                        <div class="bg-slate-50 p-3 rounded text-xs text-slate-500 mb-3">
+                            <strong class="text-slate-700">代表：</strong>Xerox, iRent<br>
+                            <strong class="text-slate-700">關鍵：</strong>資產維護能力、殘值預測。
+                        </div>
+                        <div class="border-t pt-3 mt-auto">
+                            <span class="text-xs font-bold text-indigo-600 block mb-1">📹 影片語境</span>
+                            <p class="text-xs text-slate-500">影印機不斷運作、汽車鑰匙交接、日曆快速翻頁顯示每月付款、資產循環利用的箭頭動畫。</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 49. 自助服務模式 (New) -->
+                <div class="model-card bg-white rounded-xl overflow-hidden flex flex-col">
+                    <div class="overflow-hidden h-48 bg-gray-100 relative">
+                        <img src="https://i.postimg.cc/RF21GWbt/tou-ying-pian99.jpg" alt="自助服務模式" class="w-full h-full object-cover zoom-img">
+                    </div>
+                    <div class="p-6 flex-1 flex flex-col">
+                        <h3 class="text-xl font-bold text-slate-800 mb-2">49. 自助服務模式</h3>
+                        <p class="text-sm text-slate-500 mb-4">Self-Service</p>
+                        <p class="text-slate-600 text-sm mb-4 flex-1">讓消費者承擔部分原本由員工執行的工作（如組裝、結帳），以此換取更低的價格。</p>
+                        <div class="bg-slate-50 p-3 rounded text-xs text-slate-500 mb-3">
+                            <strong class="text-slate-700">代表：</strong>IKEA, 自助加油<br>
+                            <strong class="text-slate-700">關鍵：</strong>防呆設計、價格誘因。
+                        </div>
+                        <div class="border-t pt-3 mt-auto">
+                            <span class="text-xs font-bold text-indigo-600 block mb-1">📹 影片語境</span>
+                            <p class="text-xs text-slate-500">顧客看著說明書組裝家具、自助結帳機的掃碼聲、加油站顧客自行操作油槍、價格標籤上的折扣特寫。</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Module 2 -->
+        <section id="mod2">
+            <div class="module-intro rounded-xl p-8 mb-8 shadow-lg relative overflow-hidden group">
+                <div class="absolute right-0 top-0 opacity-10 text-9xl font-black font-serif translate-x-10 -translate-y-10 group-hover:translate-x-0 transition-transform">02</div>
+                <h2 class="text-3xl font-bold mb-4">數位平台與流量 <span class="text-amber-400 text-lg block md:inline md:ml-4 font-normal">Digital Platform & Traffic</span></h2>
+                <p class="text-lg text-slate-200 max-w-3xl leading-relaxed">
+                    「連結比擁有更重要，流量是新時代的石油。」<br>
+                    數位時代的商業邏輯，不再是線性生產，而是網狀連結。平台經濟透過媒合供給與需求，創造出指數級成長的網路效應。本模組深入解析免費增值、多邊平台到 API 經濟，揭開數位巨頭的獲利秘密。
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- 3. 免費增值 -->
+                <div class="model-card bg-white rounded-xl overflow-hidden flex flex-col">
+                    <div class="overflow-hidden h-48 bg-gray-100 relative">
+                        <img src="https://i.postimg.cc/Hx7250s5/tou-ying-pian7.jpg" alt="免費增值" class="w-full h-full object-cover zoom-img">
+                    </div>
+                    <div class="p-6 flex-1 flex flex-col">
+                        <h3 class="text-xl font-bold text-slate-800 mb-2">3. 免費增值模式</h3>
+                        <p class="text-sm text-slate-500 mb-4">Freemium</p>
+                        <p class="text-slate-600 text-sm mb-4 flex-1">提供 90% 免費基礎功能換取流量，靠 10% 付費用戶獲利。免費版要「好用到願意來」，付費版要「強大到願意買」。</p>
+                        <div class="bg-slate-50 p-3 rounded text-xs text-slate-500 mb-3">
+                            <strong class="text-slate-700">代表：</strong>Dropbox, Spotify<br>
+                            <strong class="text-slate-700">關鍵：</strong>極低邊際成本、清晰的功能區隔。
+                        </div>
+                        <div class="border-t pt-3 mt-auto">
+                            <span class="text-xs font-bold text-indigo-600 block mb-1">📹 影片語境</span>
+                            <p class="text-xs text-slate-500">大門敞開人群湧入、VIP 通道發出金光、鎖頭圖示彈開解鎖、使用者升級後的快樂表情。</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 4. 多邊平台 -->
+                <div class="model-card bg-white rounded-xl overflow-hidden flex flex-col">
+                    <div class="overflow-hidden h-48 bg-gray-100 relative">
+                        <img src="https://i.postimg.cc/SxNfVbx0/tou-ying-pian9.jpg" alt="多邊平台" class="w-full h-full object-cover zoom-img">
+                    </div>
+                    <div class="p-6 flex-1 flex flex-col">
+                        <h3 class="text-xl font-bold text-slate-800 mb-2">4. 多邊平台模式</h3>
+                        <p class="text-sm text-slate-500 mb-4">Multi-sided Platform</p>
+                        <p class="text-slate-600 text-sm mb-4 flex-1">連結兩個相互依賴的群體（如司機與乘客），透過撮合交易賺手續費。平台不擁有資產，只提供場所。</p>
+                        <div class="bg-slate-50 p-3 rounded text-xs text-slate-500 mb-3">
+                            <strong class="text-slate-700">代表：</strong>Uber, Airbnb<br>
+                            <strong class="text-slate-700">關鍵：</strong>解決雞生蛋問題（流動性）、網絡效應。
+                        </div>
+                        <div class="border-t pt-3 mt-auto">
+                            <span class="text-xs font-bold text-indigo-600 block mb-1">📹 影片語境</span>
+                            <p class="text-xs text-slate-500">城市地圖上無數亮點移動並連結、雙向箭頭匯聚於中心平台、媒合成功的打勾動畫。</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 7. SaaS -->
+                <div class="model-card bg-white rounded-xl overflow-hidden flex flex-col">
+                    <div class="overflow-hidden h-48 bg-gray-100 relative">
+                        <img src="https://i.postimg.cc/4yWmxqkB/tou-ying-pian15.jpg" alt="SaaS" class="w-full h-full object-cover zoom-img">
+                    </div>
+                    <div class="p-6 flex-1 flex flex-col">
+                        <h3 class="text-xl font-bold text-slate-800 mb-2">7. 軟體即服務</h3>
+                        <p class="text-sm text-slate-500 mb-4">SaaS</p>
+                        <p class="text-slate-600 text-sm mb-4 flex-1">軟體部署在雲端，透過瀏覽器存取。採訂閱收費，隨需擴充。終結了軟體光碟時代，強調持續服務。</p>
+                        <div class="bg-slate-50 p-3 rounded text-xs text-slate-500 mb-3">
+                            <strong class="text-slate-700">代表：</strong>Salesforce<br>
+                            <strong class="text-slate-700">關鍵：</strong>高擴展性、客戶成功團隊。
+                        </div>
+                        <div class="border-t pt-3 mt-auto">
+                            <span class="text-xs font-bold text-indigo-600 block mb-1">📹 影片語境</span>
+                            <p class="text-xs text-slate-500">雲端伺服器機房、數據流向全球電腦螢幕、儀表板介面動態更新、登入畫面的流暢轉換。</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 11. 聯盟行銷 -->
+                <div class="model-card bg-white rounded-xl overflow-hidden flex flex-col">
+                    <div class="overflow-hidden h-48 bg-gray-100 relative">
+                        <img src="https://i.postimg.cc/59BrR1b8/tou-ying-pian23.jpg" alt="聯盟行銷" class="w-full h-full object-cover zoom-img">
+                    </div>
+                    <div class="p-6 flex-1 flex flex-col">
+                        <h3 class="text-xl font-bold text-slate-800 mb-2">11. 聯盟行銷模式</h3>
+                        <p class="text-sm text-slate-500 mb-4">Affiliate Marketing</p>
+                        <p class="text-slate-600 text-sm mb-4 flex-1">企業不直接投放固定廣告費，而是讓合作夥伴（網紅/推廣者）推廣，只有在「成交」時才支付佣金。</p>
+                        <div class="bg-slate-50 p-3 rounded text-xs text-slate-500 mb-3">
+                            <strong class="text-slate-700">代表：</strong>Amazon Associates, 聯盟網<br>
+                            <strong class="text-slate-700">關鍵：</strong>分潤機制、精準追蹤技術。
+                        </div>
+                        <div class="border-t pt-3 mt-auto">
+                            <span class="text-xs font-bold text-indigo-600 block mb-1">📹 影片語境</span>
+                            <p class="text-xs text-slate-500">網紅分享連結的介面特寫、數據線連接不同裝置、成交瞬間金幣從商家流向推廣者的動畫。</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 22. 電商市集 -->
+                <div class="model-card bg-white rounded-xl overflow-hidden flex flex-col">
+                    <div class="overflow-hidden h-48 bg-gray-100 relative">
+                        <img src="https://i.postimg.cc/43F10LFb/tou-ying-pian45.jpg" alt="電商市集" class="w-full h-full object-cover zoom-img">
+                    </div>
+                    <div class="p-6 flex-1 flex flex-col">
+                        <h3 class="text-xl font-bold text-slate-800 mb-2">22. 電商市集模式</h3>
+                        <p class="text-sm text-slate-500 mb-4">Marketplace</p>
+                        <p class="text-slate-600 text-sm mb-4 flex-1">平台提供基礎設施（支付、物流），讓第三方賣家與買家交易。平台不擁有商品，抽取手續費。</p>
+                        <div class="bg-slate-50 p-3 rounded text-xs text-slate-500 mb-3">
+                            <strong class="text-slate-700">代表：</strong>eBay, Amazon Marketplace<br>
+                            <strong class="text-slate-700">關鍵：</strong>信任機制 (評價)、買賣雙方規模。
+                        </div>
+                        <div class="border-t pt-3 mt-auto">
+                            <span class="text-xs font-bold text-indigo-600 block mb-1">📹 影片語境</span>
+                            <p class="text-xs text-slate-500">虛擬市集攤位林立、購物車快速移動、金幣落入平台中心、五星評價亮起。</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 23. 廣告模式 -->
+                <div class="model-card bg-white rounded-xl overflow-hidden flex flex-col">
+                    <div class="overflow-hidden h-48 bg-gray-100 relative">
+                        <img src="https://i.postimg.cc/rwVCwXBP/tou-ying-pian47.jpg" alt="廣告模式" class="w-full h-full object-cover zoom-img">
+                    </div>
+                    <div class="p-6 flex-1 flex flex-col">
+                        <h3 class="text-xl font-bold text-slate-800 mb-2">23. 廣告模式</h3>
+                        <p class="text-sm text-slate-500 mb-4">Ad-Supported Model</p>
+                        <p class="text-slate-600 text-sm mb-4 flex-1">核心產品對使用者免費，透過吸引「注意力」，將廣告版位賣給第三方來獲利。羊毛出在狗身上，豬來買單。</p>
+                        <div class="bg-slate-50 p-3 rounded text-xs text-slate-500 mb-3">
+                            <strong class="text-slate-700">代表：</strong>Google, Facebook<br>
+                            <strong class="text-slate-700">關鍵：</strong>巨大流量、精準受眾定向。
+                        </div>
+                        <div class="border-t pt-3 mt-auto">
+                            <span class="text-xs font-bold text-indigo-600 block mb-1">📹 影片語境</span>
+                            <p class="text-xs text-slate-500">眼球追蹤的紅點熱圖、大數據流動匯聚成廣告看板、精準投遞的飛鏢命中靶心。</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 30. 數據變現模式 -->
+                <div class="model-card bg-white rounded-xl overflow-hidden flex flex-col">
+                    <div class="overflow-hidden h-48 bg-gray-100 relative">
+                        <img src="https://i.postimg.cc/sDNDv58N/tou-ying-pian61.jpg" alt="數據變現模式" class="w-full h-full object-cover zoom-img">
+                    </div>
+                    <div class="p-6 flex-1 flex flex-col">
+                        <h3 class="text-xl font-bold text-slate-800 mb-2">30. 數據變現模式</h3>
+                        <p class="text-sm text-slate-500 mb-4">Data Monetization</p>
+                        <p class="text-slate-600 text-sm mb-4 flex-1">企業收集用戶行為或業務數據，經過清洗、分析、去識別化後，轉化為洞察報告賣給第三方，或用於優化獲利。</p>
+                        <div class="bg-slate-50 p-3 rounded text-xs text-slate-500 mb-3">
+                            <strong class="text-slate-700">代表：</strong>Google, 信用評等機構<br>
+                            <strong class="text-slate-700">關鍵：</strong>數據量體與品質、隱私合規。
+                        </div>
+                        <div class="border-t pt-3 mt-auto">
+                            <span class="text-xs font-bold text-indigo-600 block mb-1">📹 影片語境</span>
+                            <p class="text-xs text-slate-500">雜亂的數據流進入漏斗，經過濾鏡變成金色的條狀圖與趨勢線、數據儀表板上的指針轉向綠色獲利區。</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 31. API 經濟模式 (New) -->
+                <div class="model-card bg-white rounded-xl overflow-hidden flex flex-col">
+                    <div class="overflow-hidden h-48 bg-gray-100 relative">
+                        <img src="https://i.postimg.cc/vmjNnZMB/tou-ying-pian63.jpg" alt="API 經濟模式" class="w-full h-full object-cover zoom-img">
+                    </div>
+                    <div class="p-6 flex-1 flex flex-col">
+                        <h3 class="text-xl font-bold text-slate-800 mb-2">31. API 經濟模式</h3>
+                        <p class="text-sm text-slate-500 mb-4">API Economy</p>
+                        <p class="text-slate-600 text-sm mb-4 flex-1">企業將功能或數據封裝成 API，開放給外部開發者調用並按次收費。將企業核心能力模組化、服務化。</p>
+                        <div class="bg-slate-50 p-3 rounded text-xs text-slate-500 mb-3">
+                            <strong class="text-slate-700">代表：</strong>Twilio, Stripe<br>
+                            <strong class="text-slate-700">關鍵：</strong>高穩定性、開發者體驗 (DX)。
+                        </div>
+                        <div class="border-t pt-3 mt-auto">
+                            <span class="text-xs font-bold text-indigo-600 block mb-1">📹 影片語境</span>
+                            <p class="text-xs text-slate-500">巨大的數位插座連接不同顏色的管線、金幣隨數據流動、程式碼構建的橋樑連接兩個島嶼。</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 37. UGC -->
+                <div class="model-card bg-white rounded-xl overflow-hidden flex flex-col">
+                    <div class="overflow-hidden h-48 bg-gray-100 relative">
+                        <img src="https://i.postimg.cc/tgPhrqWd/tou-ying-pian75.jpg" alt="UGC" class="w-full h-full object-cover zoom-img">
+                    </div>
+                    <div class="p-6 flex-1 flex flex-col">
+                        <h3 class="text-xl font-bold text-slate-800 mb-2">37. UGC 模式</h3>
+                        <p class="text-sm text-slate-500 mb-4">User Generated Content</p>
+                        <p class="text-slate-600 text-sm mb-4 flex-1">平台不生產內容，提供工具讓用戶創作給其他用戶看。將內容生產成本轉嫁給大眾，靠流量變現。</p>
+                        <div class="bg-slate-50 p-3 rounded text-xs text-slate-500 mb-3">
+                            <strong class="text-slate-700">代表：</strong>YouTube, TikTok<br>
+                            <strong class="text-slate-700">關鍵：</strong>低門檻創作工具、激勵機制。
+                        </div>
+                        <div class="border-t pt-3 mt-auto">
+                            <span class="text-xs font-bold text-indigo-600 block mb-1">📹 影片語境</span>
+                            <p class="text-xs text-slate-500">無數小視窗拼貼成大螢幕、上傳進度條快速跑完、按讚愛心滿天飛、創作者對著鏡頭微笑。</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 41. 點對點模式 -->
+                <div class="model-card bg-white rounded-xl overflow-hidden flex flex-col">
+                    <div class="overflow-hidden h-48 bg-gray-100 relative">
+                        <img src="https://i.postimg.cc/Vk2hrNzn/tou-ying-pian83.jpg" alt="點對點模式" class="w-full h-full object-cover zoom-img">
+                    </div>
+                    <div class="p-6 flex-1 flex flex-col">
+                        <h3 class="text-xl font-bold text-slate-800 mb-2">41. 點對點模式 (P2P)</h3>
+                        <p class="text-sm text-slate-500 mb-4">Peer-to-Peer</p>
+                        <p class="text-slate-600 text-sm mb-4 flex-1">透過平台讓個人直接對個人進行交易（如借貸、二手買賣），去除中間商，降低交易成本。</p>
+                        <div class="bg-slate-50 p-3 rounded text-xs text-slate-500 mb-3">
+                            <strong class="text-slate-700">代表：</strong>Zopa, Lending Club<br>
+                            <strong class="text-slate-700">關鍵：</strong>信用評分、風險控管。
+                        </div>
+                        <div class="border-t pt-3 mt-auto">
+                            <span class="text-xs font-bold text-indigo-600 block mb-1">📹 影片語境</span>
+                            <p class="text-xs text-slate-500">兩支手機靠近即完成轉帳、中間的高牆倒塌變成橋樑、握手成交的特寫。</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Module 3 -->
+        <section id="mod3">
+            <div class="module-intro rounded-xl p-8 mb-8 shadow-lg relative overflow-hidden group">
+                <div class="absolute right-0 top-0 opacity-10 text-9xl font-black font-serif translate-x-10 -translate-y-10 group-hover:translate-x-0 transition-transform">03</div>
+                <h2 class="text-3xl font-bold mb-4">定價與財務策略 <span class="text-amber-400 text-lg block md:inline md:ml-4 font-normal">Pricing & Financial Strategy</span></h2>
+                <p class="text-lg text-slate-200 max-w-3xl leading-relaxed">
+                    「定價即戰略，現金流是企業的血液。」<br>
+                    同樣的產品，換個定價方式，可能就是破產與暴利的差別。從亞馬遜的現金流魔法到手遊的微交易心理學，本模組將揭示金錢流動的奧義，教你如何玩轉數字，讓財務結構成為最強的競爭武器。
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- 5. 訂閱制 -->
+                <div class="model-card bg-white rounded-xl overflow-hidden flex flex-col">
+                    <div class="overflow-hidden h-48 bg-gray-100 relative">
+                        <img src="https://i.postimg.cc/Yqt6qBgy/tou-ying-pian11.jpg" alt="訂閱制" class="w-full h-full object-cover zoom-img">
+                    </div>
+                    <div class="p-6 flex-1 flex flex-col">
+                        <h3 class="text-xl font-bold text-slate-800 mb-2">5. 訂閱制</h3>
+                        <p class="text-sm text-slate-500 mb-4">Subscription Model</p>
+                        <p class="text-slate-600 text-sm mb-4 flex-1">從「買斷」轉為「定期付費」。將一次性收入轉為經常性收入 (MRR)。重點在於讓顧客「捨不得走」。</p>
+                        <div class="bg-slate-50 p-3 rounded text-xs text-slate-500 mb-3">
+                            <strong class="text-slate-700">代表：</strong>Netflix, Zuora<br>
+                            <strong class="text-slate-700">關鍵：</strong>極低流失率、持續更新價值。
+                        </div>
+                        <div class="border-t pt-3 mt-auto">
+                            <span class="text-xs font-bold text-indigo-600 block mb-1">📹 影片語境</span>
+                            <p class="text-xs text-slate-500">日曆不斷翻頁、硬幣持續滾入存錢筒的循環動畫、無限符號 ∞ 結合金錢符號。</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 14. 現金流模式 -->
+                <div class="model-card bg-white rounded-xl overflow-hidden flex flex-col">
+                    <div class="overflow-hidden h-48 bg-gray-100 relative">
+                        <img src="https://i.postimg.cc/k4dcQ6VF/tou-ying-pian29.jpg" alt="現金流模式" class="w-full h-full object-cover zoom-img">
+                    </div>
+                    <div class="p-6 flex-1 flex flex-col">
+                        <h3 class="text-xl font-bold text-slate-800 mb-2">14. 現金流模式</h3>
+                        <p class="text-sm text-slate-500 mb-4">Cash Machine</p>
+                        <p class="text-slate-600 text-sm mb-4 flex-1">先向顧客收款，再付錢給供應商。利用時間差產生「自由現金流」進行投資，而非積壓資金在倉庫。</p>
+                        <div class="bg-slate-50 p-3 rounded text-xs text-slate-500 mb-3">
+                            <strong class="text-slate-700">代表：</strong>Dell, Amazon<br>
+                            <strong class="text-slate-700">關鍵：</strong>強勢通路地位、高庫存周轉。
+                        </div>
+                        <div class="border-t pt-3 mt-auto">
+                            <span class="text-xs font-bold text-indigo-600 block mb-1">📹 影片語境</span>
+                            <p class="text-xs text-slate-500">金錢快速流入企業水庫、水庫水位上升、延遲流出的閘門、資金變成投資工廠的縮時攝影。</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 17. 按使用付費 -->
+                <div class="model-card bg-white rounded-xl overflow-hidden flex flex-col">
+                    <div class="overflow-hidden h-48 bg-gray-100 relative">
+                        <img src="https://i.postimg.cc/sXwhMv5T/tou-ying-pian35.jpg" alt="按使用付費" class="w-full h-full object-cover zoom-img">
+                    </div>
+                    <div class="p-6 flex-1 flex flex-col">
+                        <h3 class="text-xl font-bold text-slate-800 mb-2">17. 按使用付費模式</h3>
+                        <p class="text-sm text-slate-500 mb-4">Pay-Per-Use / Utility Model</p>
+                        <p class="text-slate-600 text-sm mb-4 flex-1">計量制。打破固定費用，依照實際使用量（流量、時間、次數）收費。將產品轉為服務，降低門檻。</p>
+                        <div class="bg-slate-50 p-3 rounded text-xs text-slate-500 mb-3">
+                            <strong class="text-slate-700">代表：</strong>AWS, 水電瓦斯<br>
+                            <strong class="text-slate-700">關鍵：</strong>精確計量技術、透明計費。
+                        </div>
+                        <div class="border-t pt-3 mt-auto">
+                            <span class="text-xs font-bold text-indigo-600 block mb-1">📹 影片語境</span>
+                            <p class="text-xs text-slate-500">電表快速轉動、雲端儀表板上的使用量曲線與費用同步上升、水龍頭流出水的同時計費跳動。</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 24. 動態定價 -->
+                <div class="model-card bg-white rounded-xl overflow-hidden flex flex-col">
+                    <div class="overflow-hidden h-48 bg-gray-100 relative">
+                        <img src="https://i.postimg.cc/QCg1j00r/tou-ying-pian49.jpg" alt="動態定價" class="w-full h-full object-cover zoom-img">
+                    </div>
+                    <div class="p-6 flex-1 flex flex-col">
+                        <h3 class="text-xl font-bold text-slate-800 mb-2">24. 動態定價模式</h3>
+                        <p class="text-sm text-slate-500 mb-4">Dynamic Pricing</p>
+                        <p class="text-slate-600 text-sm mb-4 flex-1">價格隨市場供需、時間、顧客屬性即時自動調整。在需求高時漲價，低時降價，最大化收益。</p>
+                        <div class="bg-slate-50 p-3 rounded text-xs text-slate-500 mb-3">
+                            <strong class="text-slate-700">代表：</strong>Uber, 航空公司<br>
+                            <strong class="text-slate-700">關鍵：</strong>即時演算法、接受度管理。
+                        </div>
+                        <div class="border-t pt-3 mt-auto">
+                            <span class="text-xs font-bold text-indigo-600 block mb-1">📹 影片語境</span>
+                            <p class="text-xs text-slate-500">數位標籤上的數字快速跳動、曲線圖表隨人潮波動上下起伏、尖峰時刻的紅色警示。</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 29. 拍賣模式 -->
+                <div class="model-card bg-white rounded-xl overflow-hidden flex flex-col">
+                    <div class="overflow-hidden h-48 bg-gray-100 relative">
+                        <img src="https://i.postimg.cc/Kz2YmFVz/tou-ying-pian59.jpg" alt="拍賣模式" class="w-full h-full object-cover zoom-img">
+                    </div>
+                    <div class="p-6 flex-1 flex flex-col">
+                        <h3 class="text-xl font-bold text-slate-800 mb-2">29. 拍賣模式</h3>
+                        <p class="text-sm text-slate-500 mb-4">Auction</p>
+                        <p class="text-slate-600 text-sm mb-4 flex-1">價格由買方競爭決定。適用於稀缺、獨特或價值難判定的商品。價格隨出價往上攀升。</p>
+                        <div class="bg-slate-50 p-3 rounded text-xs text-slate-500 mb-3">
+                            <strong class="text-slate-700">代表：</strong>eBay, 蘇富比<br>
+                            <strong class="text-slate-700">關鍵：</strong>稀缺性、競標氛圍。
+                        </div>
+                        <div class="border-t pt-3 mt-auto">
+                            <span class="text-xs font-bold text-indigo-600 block mb-1">📹 影片語境</span>
+                            <p class="text-xs text-slate-500">木槌落下聲響、舉牌的手此起彼落、數字顯示器快速飆升、緊張的倒數計時。</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 32. 逆向拍賣模式 (New) -->
+                <div class="model-card bg-white rounded-xl overflow-hidden flex flex-col">
+                    <div class="overflow-hidden h-48 bg-gray-100 relative">
+                        <img src="https://i.postimg.cc/7YVtVVDW/tou-ying-pian65.jpg" alt="逆向拍賣模式" class="w-full h-full object-cover zoom-img">
+                    </div>
+                    <div class="p-6 flex-1 flex flex-col">
+                        <h3 class="text-xl font-bold text-slate-800 mb-2">32. 逆向拍賣模式</h3>
+                        <p class="text-sm text-slate-500 mb-4">Reverse Auction</p>
+                        <p class="text-slate-600 text-sm mb-4 flex-1">由買家出價 (Name Your Own Price)，賣家決定是否接受。適合銷售具時效性的剩餘庫存（如機票）。</p>
+                        <div class="bg-slate-50 p-3 rounded text-xs text-slate-500 mb-3">
+                            <strong class="text-slate-700">代表：</strong>Priceline, 政府標案<br>
+                            <strong class="text-slate-700">關鍵：</strong>不透明品牌機制、價格彈性庫存。
+                        </div>
+                        <div class="border-t pt-3 mt-auto">
+                            <span class="text-xs font-bold text-indigo-600 block mb-1">📹 影片語境</span>
+                            <p class="text-xs text-slate-500">買家舉著價格牌不動，多個賣家箭頭向下指、價格數字像倒數計時般下降直到成交。</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 35. 微交易 -->
+                <div class="model-card bg-white rounded-xl overflow-hidden flex flex-col">
+                    <div class="overflow-hidden h-48 bg-gray-100 relative">
+                        <img src="https://i.postimg.cc/T3s97NST/tou-ying-pian71.jpg" alt="微交易" class="w-full h-full object-cover zoom-img">
+                    </div>
+                    <div class="p-6 flex-1 flex flex-col">
+                        <h3 class="text-xl font-bold text-slate-800 mb-2">35. 微交易模式</h3>
+                        <p class="text-sm text-slate-500 mb-4">Microtransactions</p>
+                        <p class="text-slate-600 text-sm mb-4 flex-1">將產品拆解極小單位銷售（如遊戲寶物）。利用「小錢無痛感」的心理，讓用戶不知不覺累積高額消費。</p>
+                        <div class="bg-slate-50 p-3 rounded text-xs text-slate-500 mb-3">
+                            <strong class="text-slate-700">代表：</strong>Tencent, 手遊<br>
+                            <strong class="text-slate-700">關鍵：</strong>上癮迴路、無摩擦支付。
+                        </div>
+                        <div class="border-t pt-3 mt-auto">
+                            <span class="text-xs font-bold text-indigo-600 block mb-1">📹 影片語境</span>
+                            <p class="text-xs text-slate-500">金幣灑落音效、寶箱開啟光芒、手指快速點擊購買按鈕、積少成多的金幣山。</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 36. 依績效付費模式 (New) -->
+                <div class="model-card bg-white rounded-xl overflow-hidden flex flex-col">
+                    <div class="overflow-hidden h-48 bg-gray-100 relative">
+                        <img src="https://i.postimg.cc/qBGGVvYw/tou-ying-pian73.jpg" alt="依績效付費模式" class="w-full h-full object-cover zoom-img">
+                    </div>
+                    <div class="p-6 flex-1 flex flex-col">
+                        <h3 class="text-xl font-bold text-slate-800 mb-2">36. 依績效付費模式</h3>
+                        <p class="text-sm text-slate-500 mb-4">Performance-based</p>
+                        <p class="text-slate-600 text-sm mb-4 flex-1">賣方不收固定費，而是根據「實際創造的結果」收費。No win, no pay。強調風險共擔。</p>
+                        <div class="bg-slate-50 p-3 rounded text-xs text-slate-500 mb-3">
+                            <strong class="text-slate-700">代表：</strong>ESCO 能源服務, 代操公司<br>
+                            <strong class="text-slate-700">關鍵：</strong>可測量指標、專業自信。
+                        </div>
+                        <div class="border-t pt-3 mt-auto">
+                            <span class="text-xs font-bold text-indigo-600 block mb-1">📹 影片語境</span>
+                            <p class="text-xs text-slate-500">兩隻手握手成交，背景是上升的綠色圖表、金幣只在圖表上升時才掉落、電表數字下降。</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 39. 預付模式 (New) -->
+                <div class="model-card bg-white rounded-xl overflow-hidden flex flex-col">
+                    <div class="overflow-hidden h-48 bg-gray-100 relative">
+                        <img src="https://i.postimg.cc/brvSjpDV/tou-ying-pian79.jpg" alt="預付模式" class="w-full h-full object-cover zoom-img">
+                    </div>
+                    <div class="p-6 flex-1 flex flex-col">
+                        <h3 class="text-xl font-bold text-slate-800 mb-2">39. 預付模式</h3>
+                        <p class="text-sm text-slate-500 mb-4">Pre-payment</p>
+                        <p class="text-slate-600 text-sm mb-4 flex-1">讓消費者先存錢。企業獲得大量無息資金 (Float) 可供運用，並透過餘額鎖定顧客回購。</p>
+                        <div class="bg-slate-50 p-3 rounded text-xs text-slate-500 mb-3">
+                            <strong class="text-slate-700">代表：</strong>Starbucks Card, 健身房<br>
+                            <strong class="text-slate-700">關鍵：</strong>品牌忠誠度、預付誘因。
+                        </div>
+                        <div class="border-t pt-3 mt-auto">
+                            <span class="text-xs font-bold text-indigo-600 block mb-1">📹 影片語境</span>
+                            <p class="text-xs text-slate-500">咖啡卡儲值時的光芒、巨大的企業蓄水池存滿了水（資金）、顧客錢包與APP之間的連結線。</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 48. 會員制模式 (New) -->
+                <div class="model-card bg-white rounded-xl overflow-hidden flex flex-col">
+                    <div class="overflow-hidden h-48 bg-gray-100 relative">
+                        <img src="https://i.postimg.cc/Fs3pWxv7/tou-ying-pian97.jpg" alt="會員制模式" class="w-full h-full object-cover zoom-img">
+                    </div>
+                    <div class="p-6 flex-1 flex flex-col">
+                        <h3 class="text-xl font-bold text-slate-800 mb-2">48. 會員制模式</h3>
+                        <p class="text-sm text-slate-500 mb-4">Membership Model</p>
+                        <p class="text-slate-600 text-sm mb-4 flex-1">特指付費會員。用戶支付前期費用（會費）換取資格或特權。利潤主要來自會費而非商品差價。</p>
+                        <div class="bg-slate-50 p-3 rounded text-xs text-slate-500 mb-3">
+                            <strong class="text-slate-700">代表：</strong>Costco, Amazon Prime<br>
+                            <strong class="text-slate-700">關鍵：</strong>價值落差、高續約率。
+                        </div>
+                        <div class="border-t pt-3 mt-auto">
+                            <span class="text-xs font-bold text-indigo-600 block mb-1">📹 影片語境</span>
+                            <p class="text-xs text-slate-500">VIP 通道紅龍拉開、會員卡閃爍金光、購物車裝滿高 CP 值商品、一般通道與會員通道的對比。</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Module 4 -->
+        <section id="mod4">
+            <div class="module-intro rounded-xl p-8 mb-8 shadow-lg relative overflow-hidden group">
+                <div class="absolute right-0 top-0 opacity-10 text-9xl font-black font-serif translate-x-10 -translate-y-10 group-hover:translate-x-0 transition-transform">04</div>
+                <h2 class="text-3xl font-bold mb-4">零售通路與供應鏈 <span class="text-amber-400 text-lg block md:inline md:ml-4 font-normal">Retail Channels & Supply Chain</span></h2>
+                <p class="text-lg text-slate-200 max-w-3xl leading-relaxed">
+                    「通路為王，但在數位時代，效率與體驗才是王道。」<br>
+                    從沃爾瑪的實體帝國到 Shein 的快時尚神話，零售的戰場已經從貨架延伸到供應鏈的每一個環節。本模組探討如何去中間化（D2C）、如何零庫存（代發貨），以及如何整合虛實（全通路），打造無懈可擊的銷售網絡。
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- 6. D2C -->
+                <div class="model-card bg-white rounded-xl overflow-hidden flex flex-col">
+                    <div class="overflow-hidden h-48 bg-gray-100 relative">
+                        <img src="https://i.postimg.cc/HW9MNvKw/tou-ying-pian13.jpg" alt="D2C" class="w-full h-full object-cover zoom-img">
+                    </div>
+                    <div class="p-6 flex-1 flex flex-col">
+                        <h3 class="text-xl font-bold text-slate-800 mb-2">6. 直面消費者 (D2C)</h3>
+                        <p class="text-sm text-slate-500 mb-4">Direct to Consumer</p>
+                        <p class="text-slate-600 text-sm mb-4 flex-1">品牌去除中間商，直接透過官網或直營店銷售。掌握全通路數據，避免利潤被通路稀釋，建立直接關係。</p>
+                        <div class="bg-slate-50 p-3 rounded text-xs text-slate-500 mb-3">
+                            <strong class="text-slate-700">代表：</strong>Tesla, Warby Parker<br>
+                            <strong class="text-slate-700">關鍵：</strong>品牌敘事、數據分析。
+                        </div>
+                        <div class="border-t pt-3 mt-auto">
+                            <span class="text-xs font-bold text-indigo-600 block mb-1">📹 影片語境</span>
+                            <p class="text-xs text-slate-500">工廠輸送帶直接連接到消費者家門口、中間層層關卡被打碎消失、手機螢幕顯示品牌官網。</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 12. 代發貨 -->
+                <div class="model-card bg-white rounded-xl overflow-hidden flex flex-col">
+                    <div class="overflow-hidden h-48 bg-gray-100 relative">
+                        <img src="https://i.postimg.cc/nL9RYf3L/tou-ying-pian25.jpg" alt="代發貨" class="w-full h-full object-cover zoom-img">
+                    </div>
+                    <div class="p-6 flex-1 flex flex-col">
+                        <h3 class="text-xl font-bold text-slate-800 mb-2">12. 代發貨模式</h3>
+                        <p class="text-sm text-slate-500 mb-4">Dropshipping</p>
+                        <p class="text-slate-600 text-sm mb-4 flex-1">賣家不囤貨。訂單轉給供應商，由供應商直接發貨給顧客。賣家專注行銷，賺取價差，零庫存風險。</p>
+                        <div class="bg-slate-50 p-3 rounded text-xs text-slate-500 mb-3">
+                            <strong class="text-slate-700">代表：</strong>Shopify 賣家<br>
+                            <strong class="text-slate-700">關鍵：</strong>選品眼光、流量獲取。
+                        </div>
+                        <div class="border-t pt-3 mt-auto">
+                            <span class="text-xs font-bold text-indigo-600 block mb-1">📹 影片語境</span>
+                            <p class="text-xs text-slate-500">筆記型電腦發出訂單訊號、遠方倉庫自動包裝出貨、賣家悠閒喝咖啡看報表的畫面。</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 19. 白牌模式 -->
+                <div class="model-card bg-white rounded-xl overflow-hidden flex flex-col">
+                    <div class="overflow-hidden h-48 bg-gray-100 relative">
+                        <img src="https://i.postimg.cc/bJW2x4V7/tou-ying-pian39.jpg" alt="白牌模式" class="w-full h-full object-cover zoom-img">
+                    </div>
+                    <div class="p-6 flex-1 flex flex-col">
+                        <h3 class="text-xl font-bold text-slate-800 mb-2">19. 白牌模式</h3>
+                        <p class="text-sm text-slate-500 mb-4">White Label</p>
+                        <p class="text-slate-600 text-sm mb-4 flex-1">生產商製造標準化產品，讓其他公司貼牌銷售。生產商專注製造效率，品牌商專注行銷，各取所需。</p>
+                        <div class="bg-slate-50 p-3 rounded text-xs text-slate-500 mb-3">
+                            <strong class="text-slate-700">代表：</strong>富士康, 便利店自有品牌<br>
+                            <strong class="text-slate-700">關鍵：</strong>規模經濟成本、通路優勢。
+                        </div>
+                        <div class="border-t pt-3 mt-auto">
+                            <span class="text-xs font-bold text-indigo-600 block mb-1">📹 影片語境</span>
+                            <p class="text-xs text-slate-500">同一條生產線下來的瓶子被貼上 Brand A 與 Brand B 兩種標籤、巨大的無人自動化工廠。</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 21. 快時尚 -->
+                <div class="model-card bg-white rounded-xl overflow-hidden flex flex-col">
+                    <div class="overflow-hidden h-48 bg-gray-100 relative">
+                        <img src="https://i.postimg.cc/LXwNJCtx/tou-ying-pian43.jpg" alt="快時尚" class="w-full h-full object-cover zoom-img">
+                    </div>
+                    <div class="p-6 flex-1 flex flex-col">
+                        <h3 class="text-xl font-bold text-slate-800 mb-2">21. 快時尚模式</h3>
+                        <p class="text-sm text-slate-500 mb-4">Fast Fashion</p>
+                        <p class="text-slate-600 text-sm mb-4 flex-1">極致壓縮「設計-生產-上架」週期。小批量測試，熱賣款快速追加。用速度降低庫存風險，追趕潮流。</p>
+                        <div class="bg-slate-50 p-3 rounded text-xs text-slate-500 mb-3">
+                            <strong class="text-slate-700">代表：</strong>Zara, Shein<br>
+                            <strong class="text-slate-700">關鍵：</strong>極度敏捷物流、數據預測。
+                        </div>
+                        <div class="border-t pt-3 mt-auto">
+                            <span class="text-xs font-bold text-indigo-600 block mb-1">📹 影片語境</span>
+                            <p class="text-xs text-slate-500">設計圖紙飛入裁縫機瞬間變衣服、飛機快速起飛降落、貨架商品快速更換的縮時攝影。</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 33. 店中店模式 (New) -->
+                <div class="model-card bg-white rounded-xl overflow-hidden flex flex-col">
+                    <div class="overflow-hidden h-48 bg-gray-100 relative">
+                        <img src="https://i.postimg.cc/jjGM53QD/tou-ying-pian67.jpg" alt="店中店模式" class="w-full h-full object-cover zoom-img">
+                    </div>
+                    <div class="p-6 flex-1 flex flex-col">
+                        <h3 class="text-xl font-bold text-slate-800 mb-2">33. 店中店模式</h3>
+                        <p class="text-sm text-slate-500 mb-4">Shop-in-Shop</p>
+                        <p class="text-slate-600 text-sm mb-4 flex-1">品牌商在大型零售商賣場內設立專屬專區。品牌獲人流，零售商獲租金與多樣性，共創雙贏。</p>
+                        <div class="bg-slate-50 p-3 rounded text-xs text-slate-500 mb-3">
+                            <strong class="text-slate-700">代表：</strong>百貨專櫃, Best Buy<br>
+                            <strong class="text-slate-700">關鍵：</strong>客群重疊度、品牌識別度。
+                        </div>
+                        <div class="border-t pt-3 mt-auto">
+                            <span class="text-xs font-bold text-indigo-600 block mb-1">📹 影片語境</span>
+                            <p class="text-xs text-slate-500">大賣場中一個發光的精緻玻璃屋、兩種不同風格的地板交界處、品牌 Logo 在貨架上方旋轉。</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 38. 垂直整合模式 (New) -->
+                <div class="model-card bg-white rounded-xl overflow-hidden flex flex-col">
+                    <div class="overflow-hidden h-48 bg-gray-100 relative">
+                        <img src="https://i.postimg.cc/Y28QDyLc/tou-ying-pian77.jpg" alt="垂直整合模式" class="w-full h-full object-cover zoom-img">
+                    </div>
+                    <div class="p-6 flex-1 flex flex-col">
+                        <h3 class="text-xl font-bold text-slate-800 mb-2">38. 垂直整合模式</h3>
+                        <p class="text-sm text-slate-500 mb-4">Vertical Integration</p>
+                        <p class="text-slate-600 text-sm mb-4 flex-1">企業將觸手延伸至上下游。擁有原料（向上）或擁有零售通路（向下）。控制整條價值鏈以獲取最大利潤。</p>
+                        <div class="bg-slate-50 p-3 rounded text-xs text-slate-500 mb-3">
+                            <strong class="text-slate-700">代表：</strong>Tesla, Uniqlo<br>
+                            <strong class="text-slate-700">關鍵：</strong>雄厚資本、跨域管理能力。
+                        </div>
+                        <div class="border-t pt-3 mt-auto">
+                            <span class="text-xs font-bold text-indigo-600 block mb-1">📹 影片語境</span>
+                            <p class="text-xs text-slate-500">從礦山到工廠再到零售店的一條龍輸送帶、巨大的手掌握著整個產業鏈、無縫接軌的物流動畫。</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 40. 直銷模式 (New) -->
+                <div class="model-card bg-white rounded-xl overflow-hidden flex flex-col">
+                    <div class="overflow-hidden h-48 bg-gray-100 relative">
+                        <img src="https://i.postimg.cc/MT6vyqD2/tou-ying-pian81.jpg" alt="直銷模式" class="w-full h-full object-cover zoom-img">
+                    </div>
+                    <div class="p-6 flex-1 flex flex-col">
+                        <h3 class="text-xl font-bold text-slate-800 mb-2">40. 直銷模式</h3>
+                        <p class="text-sm text-slate-500 mb-4">Direct Selling / MLM</p>
+                        <p class="text-slate-600 text-sm mb-4 flex-1">不依賴店鋪，透過獨立直銷商在社交網絡中銷售。賺取佣金並從下線業績抽成。強調人際信任。</p>
+                        <div class="bg-slate-50 p-3 rounded text-xs text-slate-500 mb-3">
+                            <strong class="text-slate-700">代表：</strong>Amway, Avon<br>
+                            <strong class="text-slate-700">關鍵：</strong>獎金制度、高回購產品。
+                        </div>
+                        <div class="border-t pt-3 mt-auto">
+                            <span class="text-xs font-bold text-indigo-600 block mb-1">📹 影片語境</span>
+                            <p class="text-xs text-slate-500">一個人連結六個人，六個人再連結更多人的樹狀圖、金幣沿著連線向中心回流、家庭聚會的溫馨銷售場景。</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 43. 自有品牌 -->
+                <div class="model-card bg-white rounded-xl overflow-hidden flex flex-col">
+                    <div class="overflow-hidden h-48 bg-gray-100 relative">
+                        <img src="https://i.postimg.cc/0ySf401T/tou-ying-pian87.jpg" alt="自有品牌" class="w-full h-full object-cover zoom-img">
+                    </div>
+                    <div class="p-6 flex-1 flex flex-col">
+                        <h3 class="text-xl font-bold text-slate-800 mb-2">43. 自有品牌模式</h3>
+                        <p class="text-sm text-slate-500 mb-4">Private Label</p>
+                        <p class="text-slate-600 text-sm mb-4 flex-1">通路商委託工廠生產，掛自己品牌銷售。省去行銷與中間商成本，提供高性價比商品，利潤更佳。</p>
+                        <div class="bg-slate-50 p-3 rounded text-xs text-slate-500 mb-3">
+                            <strong class="text-slate-700">代表：</strong>Costco, 屈臣氏<br>
+                            <strong class="text-slate-700">關鍵：</strong>通路信任度、高頻消費品。
+                        </div>
+                        <div class="border-t pt-3 mt-auto">
+                            <span class="text-xs font-bold text-indigo-600 block mb-1">📹 影片語境</span>
+                            <p class="text-xs text-slate-500">工廠流水線貼上通路Logo、貨架上擺滿同品牌商品、價格標籤顯示高CP值的對比。</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 44. 實體零售模式 (New) -->
+                <div class="model-card bg-white rounded-xl overflow-hidden flex flex-col">
+                    <div class="overflow-hidden h-48 bg-gray-100 relative">
+                        <img src="https://i.postimg.cc/4yM6LmLz/tou-ying-pian89.jpg" alt="實體零售模式" class="w-full h-full object-cover zoom-img">
+                    </div>
+                    <div class="p-6 flex-1 flex flex-col">
+                        <h3 class="text-xl font-bold text-slate-800 mb-2">44. 實體零售模式</h3>
+                        <p class="text-sm text-slate-500 mb-4">Brick and Mortar</p>
+                        <p class="text-slate-600 text-sm mb-4 flex-1">最傳統的模式。在固定地點展示銷售。價值在於「即時取得」、「實體體驗」與「面對面服務」。</p>
+                        <div class="bg-slate-50 p-3 rounded text-xs text-slate-500 mb-3">
+                            <strong class="text-slate-700">代表：</strong>Walmart, 7-Eleven<br>
+                            <strong class="text-slate-700">關鍵：</strong>選址、坪效管理。
+                        </div>
+                        <div class="border-t pt-3 mt-auto">
+                            <span class="text-xs font-bold text-indigo-600 block mb-1">📹 影片語境</span>
+                            <p class="text-xs text-slate-500">繁忙的十字路口店面、顧客推著購物車結帳、溫暖的店內燈光與商品陳列特寫。</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 45. 批發模式 (New) -->
+                <div class="model-card bg-white rounded-xl overflow-hidden flex flex-col">
+                    <div class="overflow-hidden h-48 bg-gray-100 relative">
+                        <img src="https://i.postimg.cc/3w7gcM1H/tou-ying-pian91.jpg" alt="批發模式" class="w-full h-full object-cover zoom-img">
+                    </div>
+                    <div class="p-6 flex-1 flex flex-col">
+                        <h3 class="text-xl font-bold text-slate-800 mb-2">45. 批發模式</h3>
+                        <p class="text-sm text-slate-500 mb-4">Wholesale</p>
+                        <p class="text-slate-600 text-sm mb-4 flex-1">B2B 模式。製造商以低價大量賣給批發商。核心邏輯是「薄利多銷」與「大宗物流」。</p>
+                        <div class="bg-slate-50 p-3 rounded text-xs text-slate-500 mb-3">
+                            <strong class="text-slate-700">代表：</strong>Alibaba B2B, Metro<br>
+                            <strong class="text-slate-700">關鍵：</strong>物流效率、供應鏈議價。
+                        </div>
+                        <div class="border-t pt-3 mt-auto">
+                            <span class="text-xs font-bold text-indigo-600 block mb-1">📹 影片語境</span>
+                            <p class="text-xs text-slate-500">巨大的倉儲空間堆滿棧板、堆高機忙碌穿梭、卡車隊伍正在裝卸貨物。</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 46. 經銷/代理模式 (New) -->
+                <div class="model-card bg-white rounded-xl overflow-hidden flex flex-col">
+                    <div class="overflow-hidden h-48 bg-gray-100 relative">
+                        <img src="https://i.postimg.cc/kgP82rk7/tou-ying-pian93.jpg" alt="經銷/代理模式" class="w-full h-full object-cover zoom-img">
+                    </div>
+                    <div class="p-6 flex-1 flex flex-col">
+                        <h3 class="text-xl font-bold text-slate-800 mb-2">46. 經銷/代理模式</h3>
+                        <p class="text-sm text-slate-500 mb-4">Distributor</p>
+                        <p class="text-slate-600 text-sm mb-4 flex-1">原廠利用第三方拓展市場。經銷商買斷貨物賺價差；代理商不買斷賺佣金。運用在地關係。</p>
+                        <div class="bg-slate-50 p-3 rounded text-xs text-slate-500 mb-3">
+                            <strong class="text-slate-700">代表：</strong>汽車經銷商, 飲料業<br>
+                            <strong class="text-slate-700">關鍵：</strong>通路激勵、在地關係。
+                        </div>
+                        <div class="border-t pt-3 mt-auto">
+                            <span class="text-xs font-bold text-indigo-600 block mb-1">📹 影片語境</span>
+                            <p class="text-xs text-slate-500">世界地圖上標示出各地的合作夥伴、簽約儀式握手特寫、各地經銷商掛上招牌。</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 50. 全通路 -->
+                <div class="model-card bg-white rounded-xl overflow-hidden flex flex-col">
+                    <div class="overflow-hidden h-48 bg-gray-100 relative">
+                        <img src="https://i.postimg.cc/SN6L7NLr/tou-ying-pian101.jpg" alt="全通路" class="w-full h-full object-cover zoom-img">
+                    </div>
+                    <div class="p-6 flex-1 flex flex-col">
+                        <h3 class="text-xl font-bold text-slate-800 mb-2">50. 全通路模式</h3>
+                        <p class="text-sm text-slate-500 mb-4">Omni-channel / O2O</p>
+                        <p class="text-slate-600 text-sm mb-4 flex-1">整合線上與線下。線上訂線下取，或線下體驗線上買。數據與庫存打通，提供無縫體驗。</p>
+                        <div class="bg-slate-50 p-3 rounded text-xs text-slate-500 mb-3">
+                            <strong class="text-slate-700">代表：</strong>盒馬鮮生, Uniqlo<br>
+                            <strong class="text-slate-700">關鍵：</strong>庫存即時同步、利益分配。
+                        </div>
+                        <div class="border-t pt-3 mt-auto">
+                            <span class="text-xs font-bold text-indigo-600 block mb-1">📹 影片語境</span>
+                            <p class="text-xs text-slate-500">手機掃碼與實體商品互動、無限符號 ∞ 連接手機與實體店、顧客在店內用手機結帳。</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 9. 特許經營 (New) -->
+                <div class="model-card bg-white rounded-xl overflow-hidden flex flex-col">
+                    <div class="overflow-hidden h-48 bg-gray-100 relative">
+                        <img src="https://i.postimg.cc/sD12JnCb/tou-ying-pian19.jpg" alt="特許經營" class="w-full h-full object-cover zoom-img">
+                    </div>
+                    <div class="p-6 flex-1 flex flex-col">
+                        <h3 class="text-xl font-bold text-slate-800 mb-2">9. 特許經營模式</h3>
+                        <p class="text-sm text-slate-500 mb-4">Franchise</p>
+                        <p class="text-slate-600 text-sm mb-4 flex-1">總部授權品牌與 SOP 給加盟主，利用外部資金與人力實現快速擴張，同時收取加盟金與權利金。</p>
+                        <div class="bg-slate-50 p-3 rounded text-xs text-slate-500 mb-3">
+                            <strong class="text-slate-700">代表：</strong>McDonald's, 7-Eleven<br>
+                            <strong class="text-slate-700">關鍵：</strong>標準化 SOP、品牌控制力。
+                        </div>
+                        <div class="border-t pt-3 mt-auto">
+                            <span class="text-xs font-bold text-indigo-600 block mb-1">📹 影片語境</span>
+                            <p class="text-xs text-slate-500">招牌燈箱亮起、標準化製程的快速剪輯、全球地圖上據點如病毒般擴散、握手簽約特寫。</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Module 5 -->
+        <section id="mod5">
+            <div class="module-intro rounded-xl p-8 mb-8 shadow-lg relative overflow-hidden group">
+                <div class="absolute right-0 top-0 opacity-10 text-9xl font-black font-serif translate-x-10 -translate-y-10 group-hover:translate-x-0 transition-transform">05</div>
+                <h2 class="text-3xl font-bold mb-4">社會與生態系 <span class="text-amber-400 text-lg block md:inline md:ml-4 font-normal">Social & Ecosystem</span></h2>
+                <p class="text-lg text-slate-200 max-w-3xl leading-relaxed">
+                    「生態系決定生存率，共好才能走得更遠。」<br>
+                    企業不應是孤島，而應是生態系的一環。透過鎖定模式建立護城河，透過共享經濟活化資源，透過社會企業發揮影響力。本模組將帶您看見商業如何結合社群與社會價值，創造可持續的未來。
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- 15. 開源模式 -->
+                <div class="model-card bg-white rounded-xl overflow-hidden flex flex-col">
+                    <div class="overflow-hidden h-48 bg-gray-100 relative">
+                        <img src="https://i.postimg.cc/9fyPQmx9/tou-ying-pian31.jpg" alt="開源模式" class="w-full h-full object-cover zoom-img">
+                    </div>
+                    <div class="p-6 flex-1 flex flex-col">
+                        <h3 class="text-xl font-bold text-slate-800 mb-2">15. 開源模式</h3>
+                        <p class="text-sm text-slate-500 mb-4">Open Source</p>
+                        <p class="text-slate-600 text-sm mb-4 flex-1">核心代碼免費公開，允許大眾修改。獲利來自技術支援、企業版授權或硬體整合。</p>
+                        <div class="bg-slate-50 p-3 rounded text-xs text-slate-500 mb-3">
+                            <strong class="text-slate-700">代表：</strong>Red Hat, Linux<br>
+                            <strong class="text-slate-700">關鍵：</strong>開發者社群、商業版區隔。
+                        </div>
+                        <div class="border-t pt-3 mt-auto">
+                            <span class="text-xs font-bold text-indigo-600 block mb-1">📹 影片語境</span>
+                            <p class="text-xs text-slate-500">代碼瀑布流、全球光點協作編碼、打開的寶箱散發光芒、積木共同堆疊成城堡。</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 25. 鎖定模式 -->
+                <div class="model-card bg-white rounded-xl overflow-hidden flex flex-col">
+                    <div class="overflow-hidden h-48 bg-gray-100 relative">
+                        <img src="https://i.postimg.cc/cLLwN7Yr/tou-ying-pian51.jpg" alt="鎖定模式" class="w-full h-full object-cover zoom-img">
+                    </div>
+                    <div class="p-6 flex-1 flex flex-col">
+                        <h3 class="text-xl font-bold text-slate-800 mb-2">25. 鎖定模式</h3>
+                        <p class="text-sm text-slate-500 mb-4">Vendor Lock-in</p>
+                        <p class="text-slate-600 text-sm mb-4 flex-1">透過技術標準或生態系整合，大幅提高轉換成本，迫使顧客留在原品牌中（圍牆花園）。</p>
+                        <div class="bg-slate-50 p-3 rounded text-xs text-slate-500 mb-3">
+                            <strong class="text-slate-700">代表：</strong>Apple, Nespresso<br>
+                            <strong class="text-slate-700">關鍵：</strong>專有標準、初期價值。
+                        </div>
+                        <div class="border-t pt-3 mt-auto">
+                            <span class="text-xs font-bold text-indigo-600 block mb-1">📹 影片語境</span>
+                            <p class="text-xs text-slate-500">高聳的城牆圍繞著美麗花園、不同形狀的插頭無法插入插座、數據搬家時的錯誤訊息。</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 26. 群眾募資 -->
+                <div class="model-card bg-white rounded-xl overflow-hidden flex flex-col">
+                    <div class="overflow-hidden h-48 bg-gray-100 relative">
+                        <img src="https://i.postimg.cc/3NZ4sWx3/tou-ying-pian53.jpg" alt="群眾募資" class="w-full h-full object-cover zoom-img">
+                    </div>
+                    <div class="p-6 flex-1 flex flex-col">
+                        <h3 class="text-xl font-bold text-slate-800 mb-2">26. 群眾募資模式</h3>
+                        <p class="text-sm text-slate-500 mb-4">Crowdfunding</p>
+                        <p class="text-slate-600 text-sm mb-4 flex-1">產品生產前先向大眾募集資金。不只是籌錢，更是「預售」與「市場驗證」。</p>
+                        <div class="bg-slate-50 p-3 rounded text-xs text-slate-500 mb-3">
+                            <strong class="text-slate-700">代表：</strong>Kickstarter<br>
+                            <strong class="text-slate-700">關鍵：</strong>故事敘述、透明度。
+                        </div>
+                        <div class="border-t pt-3 mt-auto">
+                            <span class="text-xs font-bold text-indigo-600 block mb-1">📹 影片語境</span>
+                            <p class="text-xs text-slate-500">進度條不斷往右跑滿 100%、無數小水滴匯聚成大河、夢想原型機變成實品的轉場。</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 27. 共享經濟 -->
+                <div class="model-card bg-white rounded-xl overflow-hidden flex flex-col">
+                    <div class="overflow-hidden h-48 bg-gray-100 relative">
+                        <img src="https://i.postimg.cc/zGQbZs8p/tou-ying-pian55.jpg" alt="共享經濟" class="w-full h-full object-cover zoom-img">
+                    </div>
+                    <div class="p-6 flex-1 flex flex-col">
+                        <h3 class="text-xl font-bold text-slate-800 mb-2">27. 共享經濟模式</h3>
+                        <p class="text-sm text-slate-500 mb-4">Sharing Economy</p>
+                        <p class="text-slate-600 text-sm mb-4 flex-1">轉讓閒置資源的使用權（如空房、車）。平台不擁有資產，只負責媒合與信任管理。</p>
+                        <div class="bg-slate-50 p-3 rounded text-xs text-slate-500 mb-3">
+                            <strong class="text-slate-700">代表：</strong>Airbnb, Uber<br>
+                            <strong class="text-slate-700">關鍵：</strong>雙向信任評價、降低摩擦。
+                        </div>
+                        <div class="border-t pt-3 mt-auto">
+                            <span class="text-xs font-bold text-indigo-600 block mb-1">📹 影片語境</span>
+                            <p class="text-xs text-slate-500">鑰匙交接的手部特寫、閒置的空房燈亮起、城市中綠色光點互相連結。</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 28. 買一捐一 -->
+                <div class="model-card bg-white rounded-xl overflow-hidden flex flex-col">
+                    <div class="overflow-hidden h-48 bg-gray-100 relative">
+                        <img src="https://i.postimg.cc/rsqzNcNy/tou-ying-pian57.jpg" alt="買一捐一" class="w-full h-full object-cover zoom-img">
+                    </div>
+                    <div class="p-6 flex-1 flex flex-col">
+                        <h3 class="text-xl font-bold text-slate-800 mb-2">28. 買一捐一模式</h3>
+                        <p class="text-sm text-slate-500 mb-4">One-for-One</p>
+                        <p class="text-slate-600 text-sm mb-4 flex-1">商業銷售綁定慈善。消費者每買一件，企業就捐一件給需要的人。滿足道德消費需求。</p>
+                        <div class="bg-slate-50 p-3 rounded text-xs text-slate-500 mb-3">
+                            <strong class="text-slate-700">代表：</strong>TOMS Shoes<br>
+                            <strong class="text-slate-700">關鍵：</strong>簡單口號、產品吸引力。
+                        </div>
+                        <div class="border-t pt-3 mt-auto">
+                            <span class="text-xs font-bold text-indigo-600 block mb-1">📹 影片語境</span>
+                            <p class="text-xs text-slate-500">一雙鞋傳遞給另一雙赤腳、鏡像畫面顯示購買者與受贈者的笑容、溫暖的色調濾鏡。</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 10. 眾包模式 -->
+                <div class="model-card bg-white rounded-xl overflow-hidden flex flex-col">
+                    <div class="overflow-hidden h-48 bg-gray-100 relative">
+                        <img src="https://i.postimg.cc/j5sxncXY/tou-ying-pian21.jpg" alt="眾包模式" class="w-full h-full object-cover zoom-img">
+                    </div>
+                    <div class="p-6 flex-1 flex flex-col">
+                        <h3 class="text-xl font-bold text-slate-800 mb-2">10. 眾包模式</h3>
+                        <p class="text-sm text-slate-500 mb-4">Crowdsourcing</p>
+                        <p class="text-slate-600 text-sm mb-4 flex-1">企業將過去由內部員工執行的工作，以公開召集的方式外包給非特定的網際網路大眾網絡。</p>
+                        <div class="bg-slate-50 p-3 rounded text-xs text-slate-500 mb-3">
+                            <strong class="text-slate-700">代表：</strong>Wikipedia, Waze<br>
+                            <strong class="text-slate-700">關鍵：</strong>激勵機制、任務模組化。
+                        </div>
+                        <div class="border-t pt-3 mt-auto">
+                            <span class="text-xs font-bold text-indigo-600 block mb-1">📹 影片語境</span>
+                            <p class="text-xs text-slate-500">地球儀上無數連線匯聚、蜂巢內工蜂協作的微距鏡頭、螢幕上的任務清單被快速勾選消失。</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 42. 授權模式 (New) -->
+                <div class="model-card bg-white rounded-xl overflow-hidden flex flex-col">
+                    <div class="overflow-hidden h-48 bg-gray-100 relative">
+                        <img src="https://i.postimg.cc/CKjcRHv7/tou-ying-pian85.jpg" alt="授權模式" class="w-full h-full object-cover zoom-img">
+                    </div>
+                    <div class="p-6 flex-1 flex flex-col">
+                        <h3 class="text-xl font-bold text-slate-800 mb-2">42. 授權模式</h3>
+                        <p class="text-sm text-slate-500 mb-4">Licensing</p>
+                        <p class="text-slate-600 text-sm mb-4 flex-1">擁有 IP 但不生產，將 IP 授權給製造商使用，收取權利金。強調資產輕量化運營。</p>
+                        <div class="bg-slate-50 p-3 rounded text-xs text-slate-500 mb-3">
+                            <strong class="text-slate-700">代表：</strong>Disney, ARM<br>
+                            <strong class="text-slate-700">關鍵：</strong>高知名度 IP、品牌監管。
+                        </div>
+                        <div class="border-t pt-3 mt-auto">
+                            <span class="text-xs font-bold text-indigo-600 block mb-1">📹 影片語境</span>
+                            <p class="text-xs text-slate-500">卡通角色蓋章在不同產品上、一份金色的合約卷軸展開、智慧財產權的盾牌標誌發光。</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 47. 社會企業模式 (New) -->
+                <div class="model-card bg-white rounded-xl overflow-hidden flex flex-col">
+                    <div class="overflow-hidden h-48 bg-gray-100 relative">
+                        <img src="https://i.postimg.cc/rst0pgj4/tou-ying-pian95.jpg" alt="社會企業模式" class="w-full h-full object-cover zoom-img">
+                    </div>
+                    <div class="p-6 flex-1 flex flex-col">
+                        <h3 class="text-xl font-bold text-slate-800 mb-2">47. 社會企業模式</h3>
+                        <p class="text-sm text-slate-500 mb-4">Social Enterprise</p>
+                        <p class="text-slate-600 text-sm mb-4 flex-1">運用商業手段解決社會問題。利潤不分紅，而是再投資以擴大影響力。平衡獲利與使命。</p>
+                        <div class="bg-slate-50 p-3 rounded text-xs text-slate-500 mb-3">
+                            <strong class="text-slate-700">代表：</strong>Grameen Bank, Big Issue<br>
+                            <strong class="text-slate-700">關鍵：</strong>清晰使命、自我造血。
+                        </div>
+                        <div class="border-t pt-3 mt-auto">
+                            <span class="text-xs font-bold text-indigo-600 block mb-1">📹 影片語境</span>
+                            <p class="text-xs text-slate-500">金幣轉化為綠色嫩芽、天秤兩端分別是愛心與金錢達到平衡、幫助弱勢群體的溫暖畫面。</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Appendix -->
+        <section id="appendix" class="bg-white rounded-2xl p-8 border border-slate-200 shadow-sm">
+            <div class="flex items-center gap-4 mb-6 border-b pb-4">
+                <span class="text-3xl">🧩</span>
+                <h2 class="text-2xl font-bold text-slate-900">附錄：AI 賦能思維框架</h2>
+            </div>
+            
+            <div class="flex flex-col lg:flex-row gap-8">
+                <div class="lg:w-1/3">
+                    <img src="https://i.postimg.cc/zXYq1yYH/AI.jpg" alt="AI 五象限" class="w-full rounded-xl shadow-md border zoom-img">
+                    <p class="mt-4 text-sm text-slate-500">TONY 老師獨創：AI 應用戰略五象限</p>
+                </div>
+                <div class="lg:w-2/3 space-y-4">
+                    <div class="p-4 bg-slate-50 rounded-lg border-l-4 border-blue-500">
+                        <h4 class="font-bold text-slate-800 text-lg">1. AI+ (AI 加法)</h4>
+                        <p class="text-slate-600 text-sm mt-1">從工具出發。學習 AI 工具的操作，提升個人的數位素養與戰術執行力。</p>
+                    </div>
+                    <div class="p-4 bg-slate-50 rounded-lg border-l-4 border-green-500">
+                        <h4 class="font-bold text-slate-800 text-lg">2. +AI (加 AI)</h4>
+                        <p class="text-slate-600 text-sm mt-1">從需求出發。針對現有的商業痛點，導入 AI 作為解決方案，優化現有流程。</p>
+                    </div>
+                    <div class="p-4 bg-slate-50 rounded-lg border-l-4 border-red-500">
+                        <h4 class="font-bold text-slate-800 text-lg">3. AI- (AI 減法)</h4>
+                        <p class="text-slate-600 text-sm mt-1">利用 AI 移除低價值、重複性的繁瑣步驟，讓人專注於核心創造力與決策。</p>
+                    </div>
+                    <div class="p-4 bg-slate-50 rounded-lg border-l-4 border-amber-500">
+                        <h4 class="font-bold text-slate-800 text-lg">4. AI/ (AI 除法)</h4>
+                        <p class="text-slate-600 text-sm mt-1">重構系統。將複雜的任務拆解成極小單位，重新定義工作流程與商業邏輯。</p>
+                    </div>
+                    <div class="p-4 bg-slate-50 rounded-lg border-l-4 border-purple-500">
+                        <h4 class="font-bold text-slate-800 text-lg">5. ×AI (乘載 AI)</h4>
+                        <p class="text-slate-600 text-sm mt-1">人機協作。設計 AI 成為團隊的一份子，創造 1+1 > 2 的乘數效應與指數級成長。</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <footer class="text-center text-slate-400 text-sm py-8 border-t">
+            <p>© 2025 TONY YANG 楊文澤 老師 | AI共創導師 | 商業模式戰略全集</p>
+        </footer>
+
+    </main>
+
+    <!-- Lightbox Container -->
+    <div id="lightbox" class="lightbox fixed inset-0 z-[100] bg-black/90 flex justify-center items-center p-4">
+        <img id="lightbox-img" src="" alt="" class="max-h-[90vh] max-w-full rounded-lg shadow-2xl">
+    </div>
+
+    <script>
+        // Scroll
+        document.querySelectorAll('.nav-btn').forEach(btn => {
+            btn.addEventListener('click', (e) => {
+                const targetId = e.target.getAttribute('data-target');
+                const target = document.getElementById(targetId);
+                const headerOffset = document.getElementById('main-header').offsetHeight;
+                const elementPosition = target.getBoundingClientRect().top;
+                const offsetPosition = elementPosition + window.pageYOffset - headerOffset - 20;
+
+                window.scrollTo({
+                    top: offsetPosition,
+                    behavior: "smooth"
+                });
+            });
+        });
+
+        // Lightbox
+        const lightbox = document.getElementById('lightbox');
+        const lightboxImg = document.getElementById('lightbox-img');
+
+        document.querySelectorAll('.zoom-img').forEach(img => {
+            img.addEventListener('click', (e) => {
+                e.stopPropagation();
+                lightboxImg.src = e.target.src;
+                lightbox.classList.add('active');
+            });
+        });
+
+        lightbox.addEventListener('click', () => {
+            lightbox.classList.remove('active');
+        });
+    </script>
+</body>
+</html>
